@@ -6,3 +6,6 @@ Here is some screenshots of the app:
 ![Get Balance](https://raw.githubusercontent.com/xartifex/screenshots/master/2_sendMoney.jpg)
 * types
 ![Get Balance](https://raw.githubusercontent.com/xartifex/screenshots/master/3_types.jpg)
+* jmeter graph: response time
+![Response Time](https://raw.githubusercontent.com/xartifex/screenshots/master/4_jmeterTestsGraph_LoggingDisabled.png)
+
